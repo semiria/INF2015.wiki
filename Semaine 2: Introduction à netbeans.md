@@ -20,7 +20,7 @@
 1. Tester la modification en appuyant sur le bouton _Run_
 1. Compiler le projet en appuyant sur _Build_
 
-### Ouvrir un projet java existant
+### Ouvrir un projet Netbeans existant
 1. [Télécharger les fichiers sources](https://github.com/semiria/DemoInclusionLibrairie/archive/master.zip)
 1. Décompresser l'archive
 1. Dans l'application Netbeans, sélectionner _File_ -> _Open Project..._
