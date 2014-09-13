@@ -11,7 +11,7 @@
 Nous utiliserons la classe FileReader.java rendue disponible par Jacques Berger. Cette classe nous permettra de charger un fichier JSON en java.
 
 1. Ouvrir le projet [JSON](https://github.com/semiria/JSON/archive/master.zip) dans NetBeans
-1. Importer la librairie JSON-lib et ses dépendances (voir la liste des librairies à télécharger ()[])
+1. Importer la librairie JSON-lib et ses dépendances (voir [Importer la librairie JSON lib 2.4](https://github.com/semiria/INF2015/wiki/Semaine-3:-Utilisation-de-JSON-avec-Java#importer-la-librairie-json-lib-24))
 1. Parcourir le document JSON et afficher ses valeurs à la console
 
 ````
