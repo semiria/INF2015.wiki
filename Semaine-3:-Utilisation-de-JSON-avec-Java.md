@@ -134,3 +134,6 @@ La librairie JSON-lib 2.4 possède des dépendances à d'autres librairies exter
 * [Télécharger la librairie ezmorph 1.0.6](http://sourceforge.net/projects/ezmorph/files/ezmorph/ezmorph-1.0.6/)
 * [Télécharger la librairie commons-io-2.4-src](http://commons.apache.org/proper/commons-io/download_io.cgi)
 * Importer vos librairies dans votre projet netbeans
+
+##Solutionnaire
+Vous pouvez consulter le code [de la classe JSON.java](https://github.com/semiria/JSON/blob/5179df6d2cda409625460873d8de47eb35994be5/src/json/JSON.java)
