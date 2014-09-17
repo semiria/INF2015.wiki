@@ -132,6 +132,5 @@ La librairie JSON-lib 2.4 possède des dépendances à d'autres librairies exter
 * [Télécharger la librairie commons-collections 3.2.1](http://commons.apache.org/proper/commons-collections/download_collections.cgi)
 * [Télécharger la librairie jakarta commons-logging 1.1.1](http://archive.apache.org/dist/commons/logging/binaries/)
 * [Télécharger la librairie ezmorph 1.0.6](http://sourceforge.net/projects/ezmorph/files/ezmorph/ezmorph-1.0.6/)
-* [Télécharger la librairie ezmorph 1.0.6](http://sourceforge.net/projects/ezmorph/files/ezmorph/ezmorph-1.0.6/)
 * [Télécharger la librairie commons-io-2.4-src](http://commons.apache.org/proper/commons-io/download_io.cgi)
 * Importer vos librairies dans votre projet netbeans
