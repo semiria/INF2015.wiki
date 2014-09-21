@@ -92,7 +92,7 @@ Pour cet exercice, le nouveau projet sera l'**instance 1**
     - Clique-droit sur le projet
     - Dans le sous-menu _Git_, sélectionner _Commit..._
     - Entrer un message dans la boîte _Commit Message:_
-    - Sélectionner les fichiers pour le _commit_ dans la section _Files to Commit:_ **Attention de pas inclure le dossier nbproject/private, sinon le prochain exercice ne pourra pas être complété**
+    - Sélectionner les fichiers pour le _commit_ dans la section _Files to Commit
     - Cliquer sur _Commit_
 1. Pousser le dépôt local au dépôt distant
     - Clique-droit sur le projet
@@ -111,9 +111,9 @@ Pour cet exercice, le nouveau projet sera l'**instance 1**
 1. Admirer votre nouveau projet sur github
 
 ###Ignorer des fichiers et répertoires
-Pour éviter que des fichiers soient mis sous contrôle de version, nous pouvons indiquer à git d'ignorer certains fichiers ou dossiers. Par défaut, NetBeans ignore certains dossiers (_/dist_, _/build_), mais conserve _nbproject/private_ sous contrôle de version, ce qui pourrait être un enjeu lors du travail en équipe. Dans cet exercice, nous allons indiquer à _Git_ d'ignore le répertoire _nbproject/private_.
+Pour éviter que des fichiers soient mis sous contrôle de version, nous pouvons indiquer à git d'ignorer certains fichiers ou dossiers. Par défaut, NetBeans ignore certains dossiers (_/dist_, _/build_, _nbproject/private_). Pour ignorer des fichiers ou dossiers, il suffit de reproduire les étapes suivantes:
 
-1. Dans la vue _Files_ de NetBeans, clique-droit sur le dossier _nbproject/private_
+1. Dans la vue _Files_ de NetBeans, clique-droit sur le dossier/fichier
 1. Dans le sous-menu _Git_, sélectionner _Ignore_ puis _Ignore_
 1. Dans une fenêtre explorateur, remarquer la création d'un fichier .gitignore. Ce fichier indique à _Git_ les dossiers et fichiers à ignorer
 1. Faire un _commit_ 
@@ -137,11 +137,10 @@ Vous devrez importer le projet que vous avez créé lors de l'exercice précéda
     - _Checkout Branch_ : Branche à importer
     - _Remote Name_ : origin
     - Cliquer sur _Finish_
-1. Une fenêtre s'ouvrira à la fin de l'importation pour inviter à créer un projet NetBeans à partir des sources importées. Refusez, et créer un nouveau projet en spécifiant "Java with existing sources"
+1. Une fenêtre s'ouvrira à la fin de l'importation pour inviter à créer un projet NetBeans à partir des sources importées, acceptez.
 
 ###Modifier le dépôt distant (instance 2)
 1. Modifier et sauvegarder un fichier de votre projet nouvellement configuré pour _Git_
-1. Ajouter le fichier modifié à l'index (_add_)
 1. Faire le _commit_
 1. Pousser les modifications sur le dépôt distant
 1. Admirer la contribution au projet sur github
@@ -166,7 +165,6 @@ Pour finaliser la simulation du travail en équipe, vous devrez mettre à jour l
     - Remarquer le message du _commit_ le plus récent...
     - Fermer la fenêtre
 1. Modifier et sauvegarder la même classe dont vous avez consulté l'historique
-1. Ajouter la classe modifiée à l'index (_add_)
 1. Faire le _Commit_
     - Dans la fenêtre de dialogue, cocher _Amend Last Commit_
     - Entrer un nouveau message
@@ -180,23 +178,20 @@ Un conflit peut survenir entre autre lorsque les mêmes lignes d'un même fichie
 
 1. Mettre à jour **instance 1** et **instance 2** avec le dépôt distant (_Pull_)
 1. Modifier une ligne de l'**instance 1** dans une classe
-1. Ajouter la classe modifiée à l'index (_add_)
 1. Faire le _commit_
 1. Pousser la modification sur le dépôt distant
 1. Dans **instance 2**, modifier exactement la même ligne de la même classe
-1. Ajouter la classe modifiée à l'index (_add_)
 1. Faire le _commit_
 1. Pousser la modification sur le dépôt distant
 1. NetBeans indiquera qu'il y a un conflit, pour le régler, cliquer sur _Merge_
 1. NetBeans indiquera que Git n'a pas réussi son merge, cliquer sur _Resolve_
 1. Résoudre le conflit en sélectionnant les modifications du dépôt local ou du dépôt distant et confirmer le résultat
-1. Une fois le conflit résolu, il faut ajouter les modifications à l'index (_add_) et faire le _commit_
+1. Une fois le conflit résolu, il faut faire le _commit_
 
 ###Revenir à un _commit_ précédant sur le dépôt distant (_Revert_)
 Nous allons créer trois _commit_ insignifiants, pousser les changements sur le dépôt distant et revenir au premier _commit_ de la série. À ce point-ci des exercices, nous n'avons plus besoin de travailler avec une instance spécifique.
 
 1. Ajouter une nouvelle méthode dans le projet
-1. Ajouter la classe modifiée à l'index (_add_)
 1. Faire le _commit_ et identifier le nombre du _commit_ dans le message (Commit 1, Commit 2, Commit 3...)
 1. Répéter les étapes 1 à 3 encore 2 deux
 1. Pousser la modification sur le dépôt distant
