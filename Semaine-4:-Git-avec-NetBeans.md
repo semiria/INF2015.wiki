@@ -188,19 +188,6 @@ Un conflit peut survenir entre autre lorsque les mêmes lignes d'un même fichie
 1. Résoudre le conflit en sélectionnant les modifications du dépôt local ou du dépôt distant et confirmer le résultat
 1. Une fois le conflit résolu, il faut faire le _commit_
 
-###Revenir à un _commit_ précédant sur le dépôt distant (_Revert_)
-Nous allons créer trois _commit_ insignifiants, pousser les changements sur le dépôt distant et revenir au premier _commit_ de la série. À ce point-ci des exercices, nous n'avons plus besoin de travailler avec une instance spécifique.
-
-1. Ajouter une nouvelle méthode dans le projet
-1. Faire le _commit_ et identifier le nombre du _commit_ dans le message (Commit 1, Commit 2, Commit 3...)
-1. Répéter les étapes 1 à 3 encore 2 deux
-1. Pousser la modification sur le dépôt distant
-1. Dans le menu principal, cliquer sur _Team_, sélectionner _Revert/Recover..._ puis _Revert Commit_...
-1. Dans la fenêtre _Revert Commit_, cliquer sur _Select_
-1. Sélectionner le premier des 3 _commits_ (Commit 1)
-1. Sélectionner _Commit Revert Changes_ pour automatiquer _commiter_ le _revert_
-1. Pousser la modification sur le dépôt distant
-
 ##Solutionnaire
 Aucun solutionnaire ne sera disponible à la fin de cette démonstration
 
