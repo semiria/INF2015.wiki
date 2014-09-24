@@ -8,7 +8,7 @@
 * NetBeans 7.1
 
 ##Introduction
-Sans contrôle de version, une méthode pour géré les changements est de se créer ses propres répertoires ou ses propres fichiers en laissant une trace de la date ou de la personne qui est responsable des changements.
+Sans contrôle de version, une méthode pour gérer les changements est de se créer ses propres répertoires ou ses propres fichiers en laissant une trace de la date ou de la personne qui est responsable des changements.
 
 ````
 projetSansCVS/
