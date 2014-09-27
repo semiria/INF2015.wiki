@@ -89,12 +89,12 @@ dist/
 ````
 
 ###Importer un dépôt distant existant (instance 2)
-1. Rejoindre l'emplacement où le projet sera cloner (bureau)
-    - ````cd C:\Users\[ddXXXXXX]\Desktop\"````
+1. Rejoindre l'emplacement où le projet sera cloné
+    - ````cd /Users/mimac/Documents/demo/inf2015````
 1. Cloner le dépôt distant
     - Récupérer l'URL https du dépôt distant créé précédemment
-    - ````git clone [URL] instance2```` _Noter que instance2 correspond au nom du répertoire dans lequel le projet sera cloné_
-1. Dans NetBeans, créer un nouveau projet java en utilisant _Java Project with Existing Sources_ pour importer les sources qui ont été clonés à l'étape précédente
+    - ````git clone https://github.com/semiria/semaine5.git instance2```` _Noter que instance2 correspond au nom du répertoire dans lequel le projet sera cloné_
+1. Dans NetBeans, ouvrir le projet java instance2
 
 ###Modifier le dépôt distant (instance 2)
 1. Dans NetBeans, modifier la méthode _main_
@@ -139,12 +139,34 @@ dist/
 1. Faire le _commit_
 1. Pousser les modifications sur le dépôt distant
 
-###Annuler un commit (_Revert_)
+###Annuler un commit (_Revert_) (instance 1 ou instance 2)
+1. Ajouter une méthode à la classe principale du projet
+1. Ajouter le changement à l'index
+1. Faire un _commit_
+1. Répéter les étapes 1 à 3 3 fois afin d'ajouter 3 commits différents qui ajoutent chacun une nouvelle méthode
+    ````
+    commit 5b72cb4e1bd8da97bf8757490624f0e24150f6af
+    Author: Pascal St-Louis <pstlouis@lapresse.ca>
+    Date:   Sat Sep 27 14:35:14 2014 -0400
+    
+        FonctionC
+    
+    commit 4256bbf2e789768e887248b996d6efb3434c8bad
+    Author: Pascal St-Louis <pstlouis@lapresse.ca>
+    Date:   Sat Sep 27 14:34:26 2014 -0400
+    
+        Fonction B
+    
+    commit 8bf33f2595bdbf1e5734421f39656ca837578474
+    Author: Pascal St-Louis <pstlouis@lapresse.ca>
+    Date:   Sat Sep 27 14:33:42 2014 -0400
+    
+        fonctionA
+    ```` 
 1. Identifier le SHA du commit à annuler (_Revert_). Le SHA peut être trouvé en faisant la commande git log, ou dans la liste des commits sur _gitHub_
-1. En ligne de commande, rejoindre l'emplacement de l'instance 2
+1. En ligne de commande, rejoindre l'emplacement de l'instance sur laquelle vous avez fait vos modifications
 1. Faire la commande de revert
-    - ````git revert [SHA]````
-1. Des conflits peuvent survenir, il faudra les régler.
+    - ````git revert 4256bbf2e789768e887248b996d6efb3434c8bad````
 1. Pousser les modifications sur le dépôt distant
 
 ##Solutionnaire
@@ -152,5 +174,4 @@ Aucun solutionnaire ne sera fournit à la fin de cette démonstration.
 
 ##Références
 * [Télécharger Git (Windows, Mac, Linux, Solaris)](http://git-scm.com/downloads)
-* [Commandes utiles (Windows & Mac)](https://github.com/semiria/semaine2/wiki/Semaine-2#wiki-commandes-utiles) (Utiliser les commandes Mac/Linux pour Git Bash)
-* [Références de la semaine précédente](https://github.com/semiria/semaine4/wiki/Semaine-4#wiki-r%C3%A9f%C3%A9rences)
+* [Références de la semaine précédente](https://github.com/semiria/INF2015/wiki/Semaine-4:-Git-avec-NetBeans#r%C3%A9f%C3%A9rences)
