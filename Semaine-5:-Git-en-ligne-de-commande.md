@@ -1,6 +1,4 @@
 ##Note
-~~Le contenu de ce laboratoire est en cours de rédaction.~~
-
 _Git Bash_ est déjà installé sur les postes des laboratoires de l'UQAM. Pour installer _Git Bash_ à la maison, [consultez les références](https://github.com/semiria/semaine5/wiki#wiki-r%C3%A9f%C3%A9rences).
 
 ##Objectifs
