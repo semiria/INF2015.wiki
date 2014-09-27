@@ -1,5 +1,5 @@
 ##Note
-_Git Bash_ est déjà installé sur les postes des laboratoires de l'UQAM. Pour installer _Git Bash_ à la maison, [consultez les références](https://github.com/semiria/semaine5/wiki#wiki-r%C3%A9f%C3%A9rences).
+_Git Bash_ est déjà installé sur les postes des laboratoires de l'UQAM. Pour installer _Git Bash_ à la maison, [consultez les références](https://github.com/semiria/INF2015/wiki/Semaine-4:-Git-avec-NetBeans#r%C3%A9f%C3%A9rences).
 
 ##Objectifs
 * Manipuler les commandes principales de Git à la console
@@ -9,9 +9,7 @@ _Git Bash_ est déjà installé sur les postes des laboratoires de l'UQAM. Pour 
 * Git
 
 ##Exercices
-Les exercices sont une reprise du [laboratoire précédant](https://github.com/semiria/semaine4/wiki/Semaine-4). Le déroulement sera similaire, la seule différence étant que les actions (_clone_, _add_, _push_, etc.) seront exécutées en ligne de commande. 
-
-À des fins de compréhensions, les exercices assumeront que les projets sont créés sur le bureau dans un environnement Windows.
+Les exercices sont une reprise du [laboratoire précédant](https://github.com/semiria/INF2015/wiki/Semaine-4:-Git-avec-NetBeans). Le déroulement sera similaire, la seule différence étant que les actions (_clone_, _add_, _push_, etc.) seront exécutées en ligne de commande. 
 
 ###Configurer _Git_
 _Git_ utilisera ces préférences pour les _log_. C'est ce que vous verrez apparaître lorsque vous consulterez les _logs_ sur _Github_ ou en ligne de commande.
@@ -25,31 +23,59 @@ _Git_ utilisera ces préférences pour les _log_. C'est ce que vous verrez appar
 ###Créer un nouveau dépôt (instance 1)
 1. Créer un nouveau dépôt distant sur [_Github_](http://github.com/)
 1. Ouvrir NetBeans et créer un nouveau projet appelé instance1
+1. Compiler et exécuter le projet
 1. Ouvrir _Git Bash_
-1. Rejoindre l'emplacement du nouveau projet
-    - ````cd C:/Users/[ddXXXXXX]/Desktop/instance1````
+1. Rejoindre l'emplacement de la racine du nouveau projet
+    - ````cd Documents/demo/inf2015/instance1````
 1. Initialiser le projet _Git_
     - ````git init````
 1. Ajouter le dépôt distant
-    - ````git remote add origin [URL]````
-1. Ajouter les fichiers sources à l'index
+    - ````git remote add origin https://github.com/semiria/semaine5.git````
+1. Ajouter tous les fichiers du projet à l'exception des dossiers nbproject/private/, build/ et dist/
     - ````git add src/*````
+    - ````git add build.xml````
+    - ````git add manifest.mf````
+    - ````git add nbproject/*.*````
+1. Vérifier l'état de l'index et s'assurer que les dosssiers nbproject/private/, build/ et dist/ ne sont pas inclut dans ````Changes to be committed````
+    ````
+    Stephanies-MacBook-Air:instance1 mimac$ git status
+    On branch master
+    
+    Initial commit
+    
+    Changes to be committed:
+      (use "git rm --cached <file>..." to unstage)
+    
+    	new file:   build.xml
+    	new file:   manifest.mf
+    	new file:   nbproject/build-impl.xml
+    	new file:   nbproject/genfiles.properties
+    	new file:   nbproject/project.properties
+    	new file:   nbproject/project.xml
+    	new file:   src/instance1/Instance1.java
+    
+    Untracked files:
+      (use "git add <file>..." to include in what will be committed)
+    
+    	build/
+    	dist/
+    	nbproject/private/
+    ````
 1. Faire le _commit_
-    - ````git commit -m "[Message]"````
+    - ````git commit -m "Commit initial du projet"````
 1. Pousser les modifications sur le dépôt distant
     - ````git push origin master````
 
 ###Ignorer des fichiers (instance 1)
-1. En ligne de commande, rejoindre l'emplacement de l'instance 1
-1. Créer le fichier .gitignore
+1. Créer le fichier .gitignore à la racine du projet
     - ````touch .gitignore````
 1. Ouvrir le fichier .gitignore
-    - ````vi .gitignore````
+    - ````vim .gitignore````
 1. Ajouter les fichiers à ignorer
     - Taper le caractère `i` pour passer en mode édition
     - Ajouter tous les fichiers et dossiers à ignorer (voir exemple d'un .gitignore plus bas)
     - Taper la touche `escape` pour sortir du mode édition
-    - Taper `:wq` pour quitter le mode _VI_ en sauvegardant les modifications
+    - Taper `:wq` pour quitter le mode _VIM_ en sauvegardant les modifications
 1. Ajouter le fichier .gitignore à l'index
 1. Faire le _commit_
 1. Pousser les modifications sur le dépôt distant
@@ -57,22 +83,9 @@ _Git_ utilisera ces préférences pour les _log_. C'est ce que vous verrez appar
 ````
 #Exemple .gitignore pour NetBeans
 # NetBeans #
-nbproject/
+nbproject/private/
 build/
-nbbuild/
 dist/
-nbdist/
-nbactions.xml
-nb-configuration.xml
-build.xml
-
-# Class Files #
-*.class
-
-# Package Files #
-*.jar
-*.war
-*.ear
 ````
 
 ###Importer un dépôt distant existant (instance 2)
