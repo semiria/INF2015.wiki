@@ -2,11 +2,11 @@
 Introduire les étudiants au refactoring avec NetBeans
 
 ## Exercices
-Les exercices porteront sur le projet NetBeans [Refactor](https://github.com/semiria/Refactor). Les manipulations à effectuer sont indiquées en commentaire:
+Les exercices porteront sur le projet NetBeans [Refactor](https://github.com/semiria/Refactor). Les manipulations à effectuer sont indiquées en commentaire (notation **TODO**):
 
 ````
     void superType(){
-        Professeur professeur = new Professeur();**//TODO: Utiliser la classe parent**
+        Professeur professeur = new Professeur();//TODO: Utiliser la classe parent
     }
 ````
 
@@ -33,5 +33,7 @@ Pour renommer une classe, une méthode ou un package:
 1. Sélectionner Refactor > Move...
 1. Sélectionner le projet, le dossier, le package et la classe où la méthode sera déplacée et cliquer sur Refactor
 
+## Solutionnaire
+Le résultat des manipulations se trouve dans le dépôt distant [RefactoringCorrige](https://github.com/semiria/RefactorCorrige)
 ## Références
 [Article sur le refactoring](http://wiki.netbeans.org/Refactoring) (anglais)
