@@ -3,7 +3,10 @@
 * Expérimenter les mock objects
 
 ##Exercices
-_ScoreBoard_ est un petit programme servant à enregistrer des scores dans un fichier.
+
+[Projet initial](https://github.com/semiria/Score/)
+
+_Score_ est un petit programme servant à enregistrer des scores dans un fichier. Vous remarquez qu'en exécutant les tests unitaires, un fichier `scoreboard.txt` est créé dans le répertoire `./output`. Ceci est problématique étant donné que les tests unitaires ne devraient pas accéder au disque dur.
 
 La classe principale, PanneauScore, est responsable de savoir quel est le score actuel et délègue l'écriture du score à l'objet de type Panneau.
 
@@ -119,7 +122,7 @@ public class PanneauScoreTest {
 ````
 
 ###Injection de dépendance
-Nous remarquons que la classe PanneauScore créé elle-même un nouvel objet de type EcriveurPanneau, qui lui fait un accès du disque dur pour vérifier qu'il n'existe pas déjà un fichier existant et l'efface au besoin.
+Nous remarquons que la classe PanneauScore créé elle-même un nouvel objet de type EcriveurPanneau, qui lui fait un accès au disque dur pour vérifier qu'il n'existe pas déjà un fichier existant et l'efface au besoin.
 
 ````
 public PanneauScore () throws UnsupportedEncodingException, FileNotFoundException {
@@ -132,6 +135,13 @@ public Panneau (String fileName, String encoding) {
     encodage = encoding;
 
     effacerAncienPanneau();
+}
+
+private void effacerAncienPanneau() {
+    File vieuxPanneau = new File(nomFichier);
+    if(vieuxPanneau.exists()) {
+        vieuxPanneau.delete();
+    }
 }
 ````
 
@@ -220,3 +230,10 @@ public void testNouvellePartieQuandOnScoreAlorsLePointageAugmente() throws IOExc
 ````
 
 Lorsque vous exécutez les tests, vous remarquerez maintenant qu'aucun fichier n'est créé dans le répertoire `./output`. Vous avez maintenant des tests unitaires qui sont indépendants du disque dur.
+
+##Solutionnaire
+Les différentes étapes de l'exercice sont représentées dans une branche.
+
+* Initial: [https://github.com/semiria/Score/](https://github.com/semiria/Score/)
+* Injection dépendance: [https://github.com/semiria/Score/tree/injection-dependance](https://github.com/semiria/Score/tree/injection-dependance)
+* Mock Object: [https://github.com/semiria/Score/tree/mock-object](https://github.com/semiria/Score/tree/mock-object)
