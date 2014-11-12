@@ -8,6 +8,8 @@
 
 _Score_ est un petit programme servant à enregistrer des scores dans un fichier. Vous remarquez qu'en exécutant les tests unitaires, un fichier `scoreboard.txt` est créé dans le répertoire `./output`. Ceci est problématique étant donné que les tests unitaires ne devraient pas accéder au disque dur.
 
+_Attention! Si l'exécution de vos tests terminent avec testNouvellePartieQuandOnNeScorePasAlorsLePointageEstZero, le fichier ne sera pas créé._
+
 La classe principale, PanneauScore, est responsable de savoir quel est le score actuel et délègue l'écriture du score à l'objet de type Panneau.
 
 **PanneauScore**
