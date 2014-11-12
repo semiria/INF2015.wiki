@@ -155,8 +155,8 @@ Deux étapes seront nécessaires afin de rendre les tests unitaires indépendant
 
 ````
 public PanneauScore (IPanneau panneau) throws UnsupportedEncodingException, FileNotFoundException {
-    panneau = new Panneau(EMPLACEMENT + NOM_FICHIER, ENCODAGE);
     this.panneau = panneau;
+    this.panneau = new Panneau(EMPLACEMENT + NOM_FICHIER, ENCODAGE);
 }
 ````
 
