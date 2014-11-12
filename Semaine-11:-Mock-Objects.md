@@ -154,9 +154,9 @@ Les tests unitaires sur la classe PanneauScore devraient seulement se préoccupe
 Deux étapes seront nécessaires afin de rendre les tests unitaires indépendants. La première étape sera d'injecter l'objet Panneau au constructeur de la classe PanneauScore.
 
 ````
-public PanneauScore (Panneau panneau) throws UnsupportedEncodingException, FileNotFoundException {
+public PanneauScore (IPanneau panneau) throws UnsupportedEncodingException, FileNotFoundException {
+    panneau = new Panneau(EMPLACEMENT + NOM_FICHIER, ENCODAGE);
     this.panneau = panneau;
-    this.panneau = new Panneau(EMPLACEMENT + NOM_FICHIER, ENCODAGE);
 }
 ````
 
