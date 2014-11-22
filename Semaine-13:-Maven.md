@@ -114,14 +114,14 @@ Vous remarquerez que le projet ne compile pas puisque les librairies nécessaire
 ####Modifier le fichier pom.xml pour inclure la librairie json-lib 2.4
 1. Rechercher le plugin json-lib sur [mvnrepository](http://mvnrepository.com/) et choisir la version 2.4
 1. Copier la node _dependancy_ de Maven
-1. Dans le fichier pom.xml, coller la node tout en respectant la structure attendue du fichier
+1. Ouvrir le fichier pom.xml et ajouter une node `<dependencies><dependencies>`
+1. Coller la node que vous avez copier plus tôt à l'intérieur de la node _dependencies_
 1. Ajouter la node `<classifier>jdk15</classifier>` à votre dépendance (valide pour json-lib seulement)
-1. Exécuter le projet en faisant un _Clean and Build_
 
 _Notez que si vous passez par NetBeans pour ajouter la librairie json-lib, NetBeans ajoutera automatiquement la node classifier. Par contre, la version sera jdk13, qui n'est pas adéquate pour l'exercice._
 
 ####Utiliser l'aide de NetBans pour ajouter la librairie commons.io.IOUtils
-À ce stade de l'exercice, vous remarquerez que le projet ne compile toujours pas puisqu'il manque la librairie commons.io.IOUtils nécessaire à la classe FileReader. 
+Il manque la librairie commons.io.IOUtils nécessaire à la classe FileReader. 
 
 1. Rendez-vous à la classe FileReader
 1. Cliquez sur l'icône d'aide NetBeans (la petite ampoule à gauche de la fenêtre de code)
