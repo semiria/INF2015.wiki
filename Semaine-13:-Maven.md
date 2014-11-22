@@ -101,9 +101,7 @@ Afin d'éviter les conflits de détection avec NetBeans, il est important de fer
 
 1. Supprimer les fichiers et répertoires propres à Ant
     1. nbproject/
-    1. dist/
     1. build/
-    1. test/
     1. build.xml
 1. Ouvrir le projet dans NetBeans (Open project). Vous remarquerez que l'icône du projet sera changée.
 
