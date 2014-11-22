@@ -86,7 +86,8 @@ Afin d'éviter les conflits de détection avec NetBeans, il est important de fer
             └── java
     ````
 
-    1. Déplacer les packages de code dans le nouveau répertoire _src/main/java_
+    1. À l'aide de la commande `git mv`, déplacer les packages de code dans le nouveau répertoire _src/main/java_. *Attention, si vous ne faites pas cette manipulation à ligne de commande, git considérera que les fichiers sous le répertoire _src/main/java_ sont de nouveaux fichiers et l'historique des commits sera perdu.*
+        * `git mv src/json/ src/main/java/`
 
     ````
     └── src
@@ -101,8 +102,8 @@ Afin d'éviter les conflits de détection avec NetBeans, il est important de fer
 
 1. Supprimer les fichiers et répertoires propres à Ant
     1. nbproject/
-    1. build/
     1. build.xml
+    1. dist (n'est pas présent dans le projet JSON, mais serait à supprimer dans le cadre d'un autre projet)
 1. Ouvrir le projet dans NetBeans (Open project). Vous remarquerez que l'icône du projet sera changée.
 
 Procéder de cette façon permettra de conserver l'historique de la conversion ainsi que tous les autres _commits_ précédents. C'est la façon recommandée de faire, mais il est probable qu'elle ne s'applique pas à tous les projets. Il est possible de configurer le pom.xml afin de conserver l'emplacement des répertoires actuels, mais il est déconseillé de faire ainsi puisque c'est contre les standards.
