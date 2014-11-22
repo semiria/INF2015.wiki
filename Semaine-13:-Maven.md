@@ -16,6 +16,7 @@ Les noms et emplacements des répertoires font partis des standards de Maven. Da
 Afin d'éviter les conflits de détection avec NetBeans, il est important de fermer le projet, puis de fermer l'application avant de commencer la conversion.
 
 1. Cloner la dernière version du projet [_JSON_](https://github.com/semiria/JSON)
+1. Pointer vers la branche "correction"
 1. Créer un nouveau fichier pom.xml à la racine du projet
 
     ````
