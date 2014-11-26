@@ -86,8 +86,7 @@ Afin d'éviter les conflits de détection avec NetBeans, il est important de fer
             └── java
     ````
 
-    1. À l'aide de la commande `git mv`, déplacer les packages de code dans le nouveau répertoire _src/main/java_. *Attention, si vous ne faites pas cette manipulation à ligne de commande, git considérera que les fichiers sous le répertoire _src/main/java_ sont de nouveaux fichiers et l'historique des commits sera perdu.*
-        * `git mv src/json/ src/main/java/`
+    1. Déplacer les packages de code dans le nouveau répertoire _src/main/java_. *Si vous utilisez git à la ligne de commande, vous remarquerez que `git log src/main/java/json/JSON.java` retournera les commits seulement depuis le déplacement du fichier. Pour obtenir les logs précédants, utilisez l'option `--follow`, c'est-à-dire `git log src/main/java/json/JSON.java`*
 
     ````
     └── src
@@ -116,7 +115,7 @@ Vous remarquerez que le projet ne compile pas puisque les librairies nécessaire
 ####Modifier le fichier pom.xml pour inclure la librairie json-lib 2.4
 1. Rechercher le plugin json-lib sur [mvnrepository](http://mvnrepository.com/) et choisir la version 2.4
 1. Copier la node _dependancy_ de Maven
-1. Ouvrir le fichier pom.xml et ajouter une node `<dependencies><dependencies>`
+1. Ouvrir le fichier pom.xml et ajouter une node `<dependencies></dependencies>`
 1. Coller la node que vous avez copier plus tôt à l'intérieur de la node _dependencies_
 1. Ajouter la node `<classifier>jdk15</classifier>` à votre dépendance (valide pour json-lib seulement)
 
