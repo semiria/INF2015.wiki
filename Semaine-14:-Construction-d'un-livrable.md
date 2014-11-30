@@ -159,3 +159,6 @@ jon
 {"personnages":["jd","turk","elliot"]}
 [{"personnages":["perceval","arthur","lancelot","karadoc"]},{"personnages":["daenarys","sam","jon"]},{"personnages":["jd","turk","elliot"]}]
 ````
+
+##Solutionnaire##
+La branche [contruction-livrable](https://github.com/semiria/JSON/tree/construction-livrable) du projet [JSON](https://github.com/semiria/JSON/).
