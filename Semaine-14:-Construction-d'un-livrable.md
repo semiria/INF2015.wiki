@@ -35,7 +35,7 @@ jon
 ###Inclure les dépendances dans la construction du projet###
 Pour inclure les dépendances (ie. json-lib) lors de la construction du projet, nous devons indiquer à Maven de construire un jar contenance les dépendances.
 
-Pour se faire nous devons modifier le fichier pom.xml et ajouter la note `build` qui servira à configurer la construction du .jar:
+Pour se faire nous devons modifier le fichier pom.xml et ajouter la node `build` qui servira à configurer la construction du .jar:
 ````
 <plugin>
     <artifactId>maven-assembly-plugin</artifactId>
