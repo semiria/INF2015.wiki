@@ -32,11 +32,6 @@ jon
 [{"personnages":["perceval","arthur","lancelot","karadoc"]},{"personnages":["daenarys","sam","jon"]},{"personnages":["jd","turk","elliot"]}]
 ````
 
-* Inclure les dépendances dans la construction du projet
-* Indiquer la fonction main à utiliser lors de l'exécution du projet
-* Déplacer les ressources dans le répertoire prévus par Maven
-* Charger les ressources de façon dynamique
-
 ###Inclure les dépendances dans la construction du projet###
 Pour inclure les dépendances (ie. json-lib) lors de la construction du projet, nous devons indiquer à Maven de construire un jar contenance les dépendances.
 
