@@ -1,17 +1,17 @@
-##Note
+## Note
 _Git Bash_ est déjà installé sur les postes des laboratoires de l'UQAM. Pour installer _Git Bash_ à la maison, [consultez les références](https://github.com/semiria/INF2015/wiki/Semaine-4:-Git-avec-NetBeans#r%C3%A9f%C3%A9rences).
 
-##Objectifs
+## Objectifs
 * Manipuler les commandes principales de Git à la console
 * Manipuler un dépôt distant sur github
 
-##Prérequis
+## Prérequis
 * Git
 
-##Exercices
+## Exercices
 Les exercices sont une reprise du [laboratoire précédant](https://github.com/semiria/INF2015/wiki/Semaine-4:-Git-avec-NetBeans). Le déroulement sera similaire, la seule différence étant que les actions (_clone_, _add_, _push_, etc.) seront exécutées en ligne de commande. 
 
-###Configurer _Git_
+### Configurer _Git_
 _Git_ utilisera ces préférences pour les _log_. C'est ce que vous verrez apparaître lorsque vous consulterez les _logs_ sur _Github_ ou en ligne de commande.
 
 1. Ouvrir _Git Bash_
@@ -20,7 +20,7 @@ _Git_ utilisera ces préférences pour les _log_. C'est ce que vous verrez appar
 1. Changer l'adresse courriel
     - ````git config --global user.email "[Adresse courriel]"````
 
-###Créer un nouveau dépôt (instance 1)
+### Créer un nouveau dépôt (instance 1)
 1. Créer un nouveau dépôt distant sur [_Github_](http://github.com/)
 1. Ouvrir NetBeans et créer un nouveau projet appelé instance1
 1. Compiler et exécuter le projet
@@ -66,7 +66,7 @@ _Git_ utilisera ces préférences pour les _log_. C'est ce que vous verrez appar
 1. Pousser les modifications sur le dépôt distant
     - ````git push origin master````
 
-###Ignorer des fichiers (instance 1)
+### Ignorer des fichiers (instance 1)
 1. Créer le fichier .gitignore à la racine du projet
     - ````touch .gitignore````
 1. Ouvrir le fichier .gitignore
@@ -88,7 +88,7 @@ build/
 dist/
 ````
 
-###Importer un dépôt distant existant (instance 2)
+### Importer un dépôt distant existant (instance 2)
 1. Rejoindre l'emplacement où le projet sera cloné
     - ````cd /Users/mimac/Documents/demo/inf2015````
 1. Cloner le dépôt distant
@@ -96,7 +96,7 @@ dist/
     - ````git clone https://github.com/semiria/semaine5.git instance2```` _Noter que instance2 correspond au nom du répertoire dans lequel le projet sera cloné_
 1. Dans NetBeans, ouvrir le projet java instance2
 
-###Modifier le dépôt distant (instance 2)
+### Modifier le dépôt distant (instance 2)
 1. Dans NetBeans, modifier la méthode _main_
 1. En ligne de commande, rejoindre l'emplacement de l'instance 2
 1. Ajouter le fichier modifié à l'index
@@ -104,12 +104,12 @@ dist/
 1. Pousser les modifications sur le dépôt distant
     - ````git push origin master````
 
-###Mettre à jour le dépôt local (instance 1)
+### Mettre à jour le dépôt local (instance 1)
 1. En ligne de commande, rejoindre l'emplacement de l'instance 1
 1. Télécharger la dernière version du dépôt distant
     - ````git pull origin master```` 
 
-###Modifier le _commit_ précédant (instance 1)
+### Modifier le _commit_ précédant (instance 1)
 1. Dans NetBeans, modifier la méthode _main_
 1. En ligne de commande, rejoindre l'emplacement de l'instance 1
 1. Ajouter le fichier modifié à l'index
@@ -124,7 +124,7 @@ dist/
 1. Afficher les _logs_ et remarquer que le _commit_ de l'étape 2 a été changé pour le _commit_ de l'étape 5
 1. Pousser les modifications sur le dépôt distant
 
-###Régler un conflit de _merge_ (instance 2)
+### Régler un conflit de _merge_ (instance 2)
 1. Dans NetBeans, modifier la méthode _main_ à la même ligne que l'exercice précédant
 1. En ligne de commande, rejoindre l'emplacement de l'instance 2
 1. Ajouter le fichier modifié à l'index
@@ -139,7 +139,7 @@ dist/
 1. Faire le _commit_
 1. Pousser les modifications sur le dépôt distant
 
-###Annuler un commit (_Revert_) (instance 1 ou instance 2)
+### Annuler un commit (_Revert_) (instance 1 ou instance 2)
 1. Ajouter une méthode à la classe principale du projet
 1. Ajouter le changement à l'index
 1. Faire un _commit_
@@ -169,9 +169,9 @@ dist/
     - ````git revert 4256bbf2e789768e887248b996d6efb3434c8bad````
 1. Pousser les modifications sur le dépôt distant
 
-##Solutionnaire
+## Solutionnaire
 Aucun solutionnaire ne sera fournit à la fin de cette démonstration.
 
-##Références
+## Références
 * [Télécharger Git (Windows, Mac, Linux, Solaris)](http://git-scm.com/downloads)
 * [Références de la semaine précédente](https://github.com/semiria/INF2015/wiki/Semaine-4:-Git-avec-NetBeans#r%C3%A9f%C3%A9rences)
